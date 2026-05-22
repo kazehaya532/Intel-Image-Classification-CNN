@@ -1,0 +1,8 @@
+tensorflow
+tensorflowjs
+numpy
+matplotlib
+kaggle
+tf-keras
+tensorflow-hub
+split-folders
